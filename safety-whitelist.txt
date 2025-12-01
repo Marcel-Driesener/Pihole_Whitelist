@@ -1,0 +1,279 @@
+# _____________________________________
+#     Games
+
+# Steam
+store.steampowered.com
+steamcommunity.com
+help.steampowered.com
+api.steampowered.com
+login.steampowered.com
+
+# Epic
+epicgames.com
+epicgames.dev
+store.epicgames.com
+accounts.epicgames.com
+launchermetadata.epicgames.com
+
+# Ubi
+ubisoft.com
+ubi.com
+uplay.com
+public-ubiservices.ubi.com
+
+# GOG
+gog.com
+api.gog.com
+static.gog.com
+support.gog.com
+
+# EA
+ea.com
+origin.com
+cloudsync-prod.s3.amazonaws.com
+api1.origin.com
+
+# _______________________________
+#     Payments
+
+# Paypal
+paypal.com
+paypalobjects.com
+api.paypal.com
+www.paypal.com
+
+# Mastercard
+mastercard.com
+securecode.com
+visa.com
+
+# Sparkasse
+sparkasse.de
+s-pushTAN.de
+s-pushtan.de
+push-tan.de
+s-firmeneBanking.de
+
+# Volksbank
+vr.de
+volksbanken-raiffeisenbanken.de
+bankingonline.de
+fiducia.de
+secure2.fiducia.de
+
+# DKB
+dkb.de
+api.dkb.de
+
+# Commerzbank
+commerzbank.de
+comdirect.de
+comdirect-online.de
+
+# ING
+ing.de
+banking.ing.de
+secure.ing.de
+
+# Postbank
+postbank.de
+pbonline.de
+
+# Deutsche Bank
+deutsche-bank.de
+db.com
+meinbanking.de
+
+# HVB
+hvb.de
+unicredit.de
+
+# N26
+n26.com
+api.tech26.de
+
+# Revolut
+
+revolut.com
+api.revolut.com
+
+# Klarna
+klarna.com
+klarna.net
+
+# Sofort / Klarna
+sofort.de
+
+# GiroPay
+giropay.de
+
+
+# _____________________________________
+#     Retro Handhelds
+
+# Anbernic
+anbernic.com
+anbernic.de
+
+# Ayn / AYNTec
+ayntech.com
+ayntec.com
+
+# Retroid
+retroid.de
+retroid.com
+
+# AYANEO
+ayaneo.com
+
+
+# _____________________________________
+#     Logistics
+
+# DHL
+dhl.de
+dhl.com
+deutschepost.de
+
+# Hermes
+hermesworld.com
+myhermes.de
+
+# DPD
+dpd.de
+dpd.com
+
+# GLS
+gls-group.eu
+gls.de
+
+# _____________________________________
+#     E-Commerce
+
+# Amazon
+amazon.de
+images-na.ssl-images-amazon.com
+
+# Otto
+otto.de
+
+# Mediamarkt / Saturn
+mediamarkt.de
+saturn.de
+
+# Alternate
+alternate.de
+
+# Mindfactory
+mindfactory.de
+
+# Notebooksbiliger
+notebooksbilliger.de
+
+# Cyberport
+cyberport.de
+
+# _____________________________________
+#     Ger Gov
+
+# General
+bund.de
+deutschland.de
+
+# Elster
+elster.de
+elsteronline.de
+steuern.de
+
+# Health
+covpass.de
+digitaler-impfnachweis-app.de
+
+# Jobcentre
+arbeitsagentur.de
+jobboerse.arbeitsagentur.de
+
+# _____________________________________
+#     Entertainment
+
+# Discord
+discord.com
+discord.gg
+discordapp.com
+status.discord.com
+cdn.discordapp.com
+media.discordapp.net
+
+# Reddit
+reddit.com
+oauth.reddit.com
+www.redditstatic.com
+
+# Twitter
+x.com
+twitter.com
+abs.twimg.com
+pbs.twimg.com
+
+# Telegram
+telegram.org
+t.me
+
+# Signal
+signal.org
+cdn.signal.org
+
+# GitHub
+github.com
+raw.githubusercontent.com
+api.github.com
+githubusercontent.com
+
+# Git-Lab
+gitlab.com
+assets.gitlab-static.net
+
+# Node
+pypi.org
+files.pythonhosted.org
+registry.npmjs.org
+
+# XBOX
+login.live.com
+live.com
+xboxlive.com
+xbox.com
+xboxservices.com
+xboxlive.com
+gamepass.com
+games.xboxlive.com
+assets1.xboxlive.com
+assets2.xboxlive.com
+title.mgt.xboxlive.com
+cloudgaming.xbox.com
+play.geforcenow.com (optional)
+device.auth.xboxlive.com
+device.token.xboxlive.com
+sisu.xboxlive.com
+settings-win.data.microsoft.com
+storeedgefd.dsx.mp.microsoft.com
+packages.microsoft.com
+
+# PlayStation
+playstation.com
+sonyentertainmentnetwork.com
+api.sonyentertainmentnetwork.com
+auth.api.sonyentertainmentnetwork.com
+account.sonyentertainmentnetwork.com
+store.playstation.com
+web.np.playstation.com
+np.playstation.net
+psn.api.playstation.com
+gs-sec.ww.np.dl.playstation.net
+gs2.ww.prod.dl.playstation.net
+remoteplay.dl.playstation.net
+image.api.playstation.com
+time.windows.com
+time.apple.com
+pool.ntp.org
+
