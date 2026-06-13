@@ -47,6 +47,21 @@ mastercard.com
 securecode.com
 visa.com
 
+# Stripe
+stripe.com
+js.stripe.com
+api.stripe.com
+checkout.stripe.com
+
+# Braintree
+braintreegateway.com
+braintree-api.com
+paypalobjects.com
+
+# Adyen
+adyen.com
+checkoutshopper-live.adyen.com
+
 # Sparkasse
 sparkasse.de
 s-pushTAN.de
@@ -93,7 +108,6 @@ n26.com
 api.tech26.de
 
 # Revolut
-
 revolut.com
 api.revolut.com
 
@@ -147,6 +161,18 @@ dpd.com
 gls-group.eu
 gls.de
 
+# UPS
+ups.com
+wwwapps.ups.com
+
+# FedEx
+fedex.com
+fedex.de
+
+# Amazon Logistics
+amazon-logistics.com
+logistics.amazon.de
+
 # _____________________________________
 #     E-Commerce
 
@@ -173,17 +199,28 @@ notebooksbilliger.de
 # Cyberport
 cyberport.de
 
+# Check24
+check24.de
+
+# Idealo
+idealo.de
+
 # _____________________________________
 #     Ger Gov
 
 # General
 bund.de
 deutschland.de
+bundesnetzagentur.de
 
 # Elster
 elster.de
 elsteronline.de
 steuern.de
+
+# DATEV
+datev.de
+datev.com
 
 # Health
 covpass.de
@@ -223,20 +260,55 @@ t.me
 signal.org
 cdn.signal.org
 
+# Twitch
+twitch.tv
+static.twitchsvc.net
+usher.twitchapps.com
+api.twitch.tv
+gql.twitch.tv
+
+# YouTube / Google Video
+youtube.com
+www.youtube.com
+googlevideo.com
+ytimg.com
+youtube-nocookie.com
+
+# Spotify
+spotify.com
+spclient.wg.spotify.com
+apresolve.spotify.com
+api.spotify.com
+
 # GitHub
 github.com
 raw.githubusercontent.com
 api.github.com
 githubusercontent.com
+codeload.github.com
 
-# Git-Lab
+# GitLab
 gitlab.com
 assets.gitlab-static.net
 
-# Node
+# Node / Python / npm
 pypi.org
 files.pythonhosted.org
 registry.npmjs.org
+npmjs.com
+
+# Docker
+hub.docker.com
+registry-1.docker.io
+auth.docker.io
+production.cloudflare.docker.com
+
+# Arch Linux
+archlinux.org
+aur.archlinux.org
+mirror.23media.com
+mirrors.kernel.org
+geo.mirror.pkgbuild.com
 
 # XBOX
 login.live.com
@@ -244,14 +316,13 @@ live.com
 xboxlive.com
 xbox.com
 xboxservices.com
-xboxlive.com
 gamepass.com
 games.xboxlive.com
 assets1.xboxlive.com
 assets2.xboxlive.com
 title.mgt.xboxlive.com
 cloudgaming.xbox.com
-play.geforcenow.com (optional)
+play.geforcenow.com
 device.auth.xboxlive.com
 device.token.xboxlive.com
 sisu.xboxlive.com
@@ -276,4 +347,3 @@ image.api.playstation.com
 time.windows.com
 time.apple.com
 pool.ntp.org
-
